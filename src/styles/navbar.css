@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px 20px;
+    align-items: center;
+    height: 80px;
+    background-color: #193A6F;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.30);
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+
+.navbar img {
+    width: 100px;
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: auto;
+}
+
+.navbar-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.navbar-links button {
+    margin-top: 0px;
+    width: auto;
+    font-size: 16px;
+    display: flex;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.navbar-links li a:hover {
+    color: #F98125;
+}
+
+.navbar-links button:hover {
+    background-color: #ce6617;
+    color: black;
+}
+
+.logout-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.logout-modal-content {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.0.2);
+}
+
+.logout-modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logout-modal-buttons button{
+    padding: 8 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.logout-modal-buttons .confirm {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.logout-modal-buttons .cancel {
+    background-color: #ddd;
+    color: black;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 50px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .navbar-links {
+        position: fixed;
+        top: 50px;
+        right: -100%;
+        padding-right: 40px;
+        background-color: #193A6F;
+        flex-direction: column;
+        width: 40%;
+        height: 100vh;
+        justify-content: flex-start;
+        padding-top: 40px;
+        transition: right 0.3s ease;
+    }
+
+    .navbar-links.active {
+        right: 0;
+        top: 50px;
+    }
+
+    .navbar-links li {
+        margin: 20px 0;
+    }
+
+    .navbar-links button {
+        margin-top: 5px;
+    }
+
+    .logout-modal-content{
+        width: 50%;
+    }
+}
